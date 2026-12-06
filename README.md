@@ -14,6 +14,7 @@ profiles) is isolated in its own repo too.
 | [southbyte-spark-profiles](https://github.com/MvdB/southbyte-spark-profiles) | DGX Spark (GB10) validated vLLM + vLLM-omni profiles, custom kernels, benchmarks |
 | [southbyte-image](https://github.com/MvdB/southbyte-image) | Text-to-image serving + evaluation (diffusers) |
 | [southbyte-music](https://github.com/MvdB/southbyte-music) | Text-to-music serving (MiniMax-Music3 via SGLang-Omni) + web interface, Helm chart |
+| [southbyte-transkript](https://github.com/MvdB/southbyte-transkript) | Recording in, minutes out: speaker diarization (Nemotron-3-Diarization) + speech recognition (Rumble-2-Flash or Nemotron ASR), web interface; signed one-container image for a GPU slice (MIG) on Kubernetes |
 | [southbyte-results](https://github.com/MvdB/southbyte-results) | Cross-modality results → website [results.southbyte.de](https://results.southbyte.de/) + dataset [SouthByte/dgx-spark-eval](https://huggingface.co/datasets/SouthByte/dgx-spark-eval) |
 
 ## How the family fits together
